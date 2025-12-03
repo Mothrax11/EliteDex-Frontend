@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">EliteDex</string>
+    <string name="usuario_correo">Usuario / Correo</string>
+    <string name="contrasena">Contraseña</string>
+    <string name="iniciar_sesion">Iniciar sesión</string>
+    <string name="registrarme">Registrarme</string>
+    <string name="nombre_de_usuario">Nombre de usuario</string>
+    <string name="email">Email</string>
+    <string name="ajustes">Ajustes</string>
+</resources>
